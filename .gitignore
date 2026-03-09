@@ -1,0 +1,56 @@
+﻿# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Visual Studio files
+.vs/
+*.vsidx
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish output
+publish/
+*.publishsettings
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IIS Express
+/.vs/config/applicationhost.config
+
+# Temporary files
+*.tmp
+*.temp
+
+# Entity Framework
+*.mdf
+*.ldf
+
+# Node modules (if frontend used)
+node_modules/
+
+# Environment files
+.env
+appsettings.Development.json
