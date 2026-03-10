@@ -10,5 +10,11 @@ namespace POS_System.Controllers
         {
             return View();
         }
+
+        [HttpGet("Add")]
+        public IActionResult AddProduct()
+        {
+            return View("ProductForm");
+        }
     }
 }
