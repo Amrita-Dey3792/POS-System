@@ -31,6 +31,9 @@ namespace POS_System
                 pattern: "{controller=Home}/{action=Index}/{id?}");
 
             app.Run();
+
+
         }
     }
 }
+

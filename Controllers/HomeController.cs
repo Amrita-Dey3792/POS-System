@@ -1,6 +1,6 @@
-using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using POS_System.Models;
+using System.Diagnostics;
 
 namespace POS_System.Controllers
 {
@@ -22,6 +22,9 @@ namespace POS_System.Controllers
         {
             return View();
         }
+
+
+
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()

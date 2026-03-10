@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using POS_System.Models.ViewModels;
 
 namespace POS_System.Controllers
 {
@@ -7,11 +8,30 @@ namespace POS_System.Controllers
         public IActionResult Login()
         {
             return View();
+
+
+
         }
 
-        public IActionResult SignUp()
+        public IActionResult Register()
         {
             return View();
+        }
+
+        [HttpPost]
+        public IActionResult Register(RegisterViewModel model)
+        {
+
+            if (!ModelState.IsValid)
+                return View(model);
+
+
+            return View();
+        }
+
+        public ContentResult Logout()
+        {
+            return Content("Logout Sucessfull");
         }
     }
 }

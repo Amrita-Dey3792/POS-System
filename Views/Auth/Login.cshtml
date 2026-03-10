@@ -1,4 +1,5 @@
-﻿
+﻿@using POS_System.Helpers
+
 @{
     Layout = null;
 }
@@ -12,41 +13,41 @@
 </head>
 <body>
     <div class="flex min-h-screen items-center justify-center  px-6 py-12">
-        <div class="card w-full max-w-sm shadow-xl ">
+        <div class="card w-full max-w-sm ">
             <div class="card-body">
                 <!-- Logo -->
                 <div class="text-center mb-6 flex flex-col items-center">
-                    <img class="w-16" src="~/assects/logo.png" />
+                    <img class="w-16" src="@SiteAssets.LogoPath" />
                     <h2 class="mt-4 text-2xl font-bold">Sign in to your account</h2>
                 </div>
 
                 <!-- Form -->
                 <form class="space-y-4">
                     <div class="form-control">
-                        <label class="label">
-                            <span class="label-text">Email address</span>
+                        <label class="mb-2 block">
+                            Email
                         </label>
                         <input type="email" placeholder="Enter your email" class="input input-bordered w-full text-white placeholder-gray-400 focus:outline-indigo-500" required />
                     </div>
 
                     <div class="form-control">
                         <div class="flex justify-between items-center">
-                            <label class="label">
-                                <span class="label-text">Password</span>
+                            <label class="mb-2 block">
+                                Password
                             </label>
-                            <a href="#" class="text-sm text-indigo-400 hover:text-indigo-300 font-semibold">Forgot password?</a>
+                            <a href="#" class="text-sm bg-gradient-to-r from-fuchsia-600 to-pink-600 bg-clip-text text-transparent font-semibold">Forgot password?</a>
                         </div>
                         <input type="password" placeholder="Enter your password" class="input input-bordered w-full text-white placeholder-gray-400 focus:outline-indigo-500" required />
                     </div>
 
                     <div class="form-control mt-2">
-                        <button type="submit" class="btn btn-primary w-full">Sign in</button>
+                        <button type="submit" class="btn text-white bg-gradient-to-r from-fuchsia-600 to-pink-600 w-full">Sign in</button>
                     </div>
                 </form>
 
-                <p class="mt-6 text-center text-gray-400 text-sm">
+                <p class="mt-6 text-center  text-sm">
                     Not a member?
-                    <a asp-controller="Auth" asp-action="SignUp" as class="text-indigo-400 hover:text-indigo-300 font-semibold">Sign Up</a>
+                    <a asp-controller="Auth" asp-action="Register" as class="bg-gradient-to-r from-fuchsia-600 to-pink-600 bg-clip-text text-transparent font-semibold">Sign Up</a>
                 </p>
             </div>
         </div>

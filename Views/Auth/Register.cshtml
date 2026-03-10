@@ -1,0 +1,97 @@
+﻿@using POS_System.Helpers
+@using POS_System.Models.ViewModels
+@{
+    Layout = null;
+}
+
+@model RegisterViewModel
+
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="~/css/output.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="flex min-h-screen items-center justify-center px-6 py-12">
+        <div class="card w-full max-w-sm">
+            <div class="card-body">
+
+                <!-- Logo -->
+                <div class="text-center mb-6 flex flex-col items-center">
+                    <img class="w-16" src="@SiteAssets.LogoPath" />
+                    <h2 class="mt-4 text-2xl font-bold">Create an account</h2>
+                    
+                </div>
+
+                <!-- Register Form -->
+                <form asp-controller="Auth" asp-action="Register" class="space-y-4">
+
+                    <div class="form-control">
+                        <label asp-for="Name" class="mb-2 block">
+                            Full Name
+                        </label>
+                        <input asp-for="Name" type="text" placeholder="Enter your name"
+                               class="input input-bordered w-full"
+                               />
+                        <span asp-validation-for="Name" class="text-red-500 text-sm mt-1 block"></span>
+                    </div>
+
+                    <div class="form-control">
+                        <label asp-for="Email" class="mb-2 block">
+                            Email
+                        </label>
+                        <input asp-for="Email" type="email" placeholder="Enter your email"
+                               class="input input-bordered w-full"
+                               required />
+
+                        <span asp-validation-for="Email" class="text-red-500 text-sm mt-1 block"></span>
+                    </div>
+
+                    <div class="form-control">
+                        <label asp-for="Password" class="mb-2 block">
+                            Password
+                        </label>
+                        <input asp-for="Password" type="password" placeholder="Create password"
+                               class="input input-bordered w-full"
+                               required />
+                        <span asp-validation-for="Password" class="text-red-500 text-sm mt-1 block"></span>
+                    </div>
+
+                    <div class="form-control">
+                        <label asp-for="ConfirmPassword" class="mb-2 block">
+                            Confirm Password
+                        </label>
+                        <input asp-for="ConfirmPassword" type="password" placeholder="Confirm password"
+                               class="input input-bordered w-full"
+                               required />
+
+                        <span asp-validation-for="ConfirmPassword" class="text-red-500 text-sm mt-1 block"></span>
+                    </div>
+
+                    <div class="form-control mt-4">
+                        <button type="submit" class="btn text-white bg-gradient-to-r from-fuchsia-600 to-pink-600 w-full">
+                            Register
+                        </button>
+                    </div>
+
+                </form>
+
+                <p class="mt-6 text-center text-sm text-gray-500">
+                    Already have an account?
+                    <a asp-controller="Auth" asp-action="Login" class="font-semibold bg-gradient-to-r from-fuchsia-600 to-pink-600 bg-clip-text text-transparent">
+                        Sign In
+                    </a>
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="~/js/site.js"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <partial name="_ValidationScriptsPartial" />
+    
+</body>
+</html>
